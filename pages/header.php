@@ -41,6 +41,10 @@ if (session_status() == PHP_SESSION_NONE) {
                         Mes réservations
                     </a>
 
+                    <a class="btn btn-light" href="/pages/reservation_recues.php">
+                        Réservations reçues
+                    </a>
+
                     <a class="btn btn-success" href="/pages/publier_trajet.php">
                         + Publier
                     </a>

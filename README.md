@@ -2,14 +2,12 @@
 
 CovoitGo est une application web de covoiturage conçue pour faciliter les déplacements entre les villes du Maroc, réduire les frais de transport et encourager la mobilité collaborative.
 
-Ce projet est réalisé dans le cadre de ma formation en développement web Full Stack à YouCode – UM6P, Safi.
-
 ## Objectifs du projet
 
 - Faciliter la mise en relation entre conducteurs et passagers.
 - Simplifier la recherche et la réservation de trajets.
 - Réduire les coûts de déplacement.
-- Développer une application dynamique avec PHP et MySQL.
+- Développer une application dynamique avec PHP et MySQLi.
 - Mettre en pratique les concepts de conception UML et de gestion des bases de données relationnelles.
 
 ## Fonctionnalités
@@ -24,14 +22,18 @@ Ce projet est réalisé dans le cadre de ma formation en développement web Full
 - Publication de trajets.
 - Recherche par ville de départ et d'arrivée.
 - Consultation des trajets disponibles.
+- Affichage des détails d'un trajet.
+- Consultation de ses propres trajets.
 - Modification et suppression de ses propres trajets.
 
-### Réservations et avis — En développement
+### Gestion des réservations
 - Réservation de places.
-- Consultation des réservations.
-- Acceptation et refus des demandes.
-- Gestion des places disponibles.
-- Publication des notes et des avis.
+- Consultation de ses réservations.
+- Consultation des réservations reçues.
+- Confirmation et annulation des réservations.
+- Calcul des places restantes.
+- Vérification des places disponibles.
+- Interdiction de réserver son propre trajet.
 
 ## Technologies utilisées
 
@@ -50,9 +52,9 @@ Ce projet est réalisé dans le cadre de ma formation en développement web Full
 | `users` | Gestion des utilisateurs |
 | `trips` | Gestion des trajets |
 | `reservations` | Gestion des réservations |
-| `reviews` | Gestion des notes et des avis |
+| `reviews` | Table conservée dans le schéma, non utilisée |
 
-Les interactions entre PHP et MySQL sont réalisées avec MySQLi.
+Les interactions entre PHP et MySQL sont réalisées avec MySQLi en programmation procédurale.
 
 ## Conception et modélisation
 
@@ -66,19 +68,19 @@ Les interactions entre PHP et MySQL sont réalisées avec MySQLi.
 - Hachage des mots de passe.
 - Requêtes préparées MySQLi.
 - Gestion des sessions PHP.
+- Protection des pages privées.
 - Contrôle des droits d'accès aux opérations de modification et de suppression.
+- Vérification des droits de gestion des réservations.
 
 ## Compétences développées
 
 - Développement Front-End et Back-End.
+- Programmation PHP procédurale.
 - Conception de bases de données relationnelles.
 - Manipulation des requêtes SQL et des jointures.
 - Opérations CRUD.
-- Gestion de l'authentification.
+- Gestion de l'authentification et des sessions.
+- Manipulation des formulaires GET et POST.
 - Modélisation UML.
 - Utilisation de Docker.
 - Gestion de versions avec Git et GitHub.
-
-## Statut du projet
-
-Projet en cours de développement.

@@ -125,10 +125,8 @@ require __DIR__ . '/pages/header.php';
                             <?= $t['price'] ?> DH
                         </span>
 
-                        <a class="btn btn-outline-success" href="pages/trajet.php?id=<?= $t['id'] ?>">
-
+                        <a class="btn btn-outline-success" href="/pages/trajet.php?id=<?= $t['id'] ?>">
                             Voir le trajet
-
                         </a>
 
                     </div>

@@ -34,5 +34,3 @@ USE covoitgo;
 SELECT * FROM users;
 
 SELECT * FROM trips;
-
-DESCRIBE trips;
